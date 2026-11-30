@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "siteUrl": "aitoken.global",
+    "snapshotDate": "2026-11-30",
+    "rangeDays": 30,
+    "dataSource": "cloudflare"
+  },
+  "rows": [
+    {
+      "country": "CN",
+      "visits": 320
+    },
+    {
+      "country": "US",
+      "visits": 130
+    },
+    {
+      "country": "VN",
+      "visits": 80
+    },
+    {
+      "country": "ES",
+      "visits": 50
+    },
+    {
+      "country": "TW",
+      "visits": 40
+    },
+    {
+      "country": "CO",
+      "visits": 30
+    },
+    {
+      "country": "IN",
+      "visits": 30
+    },
+    {
+      "country": "ID",
+      "visits": 20
+    },
+    {
+      "country": "LT",
+      "visits": 20
+    },
+    {
+      "country": "DE",
+      "visits": 20
+    },
+    {
+      "country": "KZ",
+      "visits": 20
+    },
+    {
+      "country": "VE",
+      "visits": 20
+    },
+    {
+      "country": "JP",
+      "visits": 10
+    },
+    {
+      "country": "DK",
+      "visits": 10
+    },
+    {
+      "country": "NL",
+      "visits": 10
+    },
+    {
+      "country": "BG",
+      "visits": 10
+    },
+    {
+      "country": "CL",
+      "visits": 10
+    },
+    {
+      "country": "PL",
+      "visits": 10
+    },
+    {
+      "country": "BO",
+      "visits": 10
+    },
+    {
+      "country": "KG",
+      "visits": 10
+    },
+    {
+      "country": "PK",
+      "visits": 10
+    },
+    {
+      "country": "CA",
+      "visits": 10
+    },
+    {
+      "country": "SA",
+      "visits": 10
+    },
+    {
+      "country": "GB",
+      "visits": 10
+    },
+    {
+      "country": "AU",
+      "visits": 10
+    }
+  ]
+}

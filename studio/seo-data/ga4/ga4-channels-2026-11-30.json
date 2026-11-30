@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "siteUrl": "aitoken.global",
+    "snapshotDate": "2026-11-30",
+    "rangeDays": 30,
+    "dataSource": "ga4"
+  },
+  "rows": [
+    {
+      "channel": "Organic Search",
+      "users": 43,
+      "sessions": 61,
+      "engagementRate": 0.7049180327868853,
+      "avgEngagementSeconds": 54
+    },
+    {
+      "channel": "Direct",
+      "users": 12,
+      "sessions": 14,
+      "engagementRate": 0.7142857142857143,
+      "avgEngagementSeconds": 109
+    },
+    {
+      "channel": "Unassigned",
+      "users": 3,
+      "sessions": 3,
+      "engagementRate": 0,
+      "avgEngagementSeconds": 136
+    },
+    {
+      "channel": "AI Assistant",
+      "users": 2,
+      "sessions": 3,
+      "engagementRate": 0.3333333333333333,
+      "avgEngagementSeconds": 6
+    },
+    {
+      "channel": "Referral",
+      "users": 2,
+      "sessions": 5,
+      "engagementRate": 0.2,
+      "avgEngagementSeconds": 10
+    }
+  ]
+}

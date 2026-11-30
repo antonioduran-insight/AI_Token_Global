@@ -1,0 +1,2896 @@
+{
+  "siteUrl": "aitoken.global",
+  "snapshotDate": "2026-11-30",
+  "rangeDays": 30,
+  "dataSource": "gsc",
+  "rows": [
+    {
+      "page": "/en/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "en",
+      "clicks": 15,
+      "impressions": 959,
+      "ctr": 0.01564129301355579,
+      "position": 6.830031282586027
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 908,
+      "ctr": 0,
+      "position": 7.89647577092511
+    },
+    {
+      "page": "/en/blog/buying-ai-tokens-for-personal-use/",
+      "locale": "en",
+      "clicks": 11,
+      "impressions": 698,
+      "ctr": 0.015759312320916905,
+      "position": 12.577363896848137
+    },
+    {
+      "page": "/en/",
+      "locale": "en",
+      "clicks": 17,
+      "impressions": 633,
+      "ctr": 0.026856240126382307,
+      "position": 8.345971563981042
+    },
+    {
+      "page": "/en/blog/understanding-ai-token-usage-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 509,
+      "ctr": 0,
+      "position": 16.56188605108055
+    },
+    {
+      "page": "/es/blog/por-que-claude-sigue-interrumpiendo-la-conversacion-a-mitad-de-camino/",
+      "locale": "es",
+      "clicks": 4,
+      "impressions": 432,
+      "ctr": 0.009259259259259259,
+      "position": 6.75462962962963
+    },
+    {
+      "page": "/en/blog/chatgpt-api-pricing-vs-subscription-cost-difference/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 390,
+      "ctr": 0,
+      "position": 29.879487179487178
+    },
+    {
+      "page": "/es/claude-api/",
+      "locale": "es",
+      "clicks": 2,
+      "impressions": 389,
+      "ctr": 0.005141388174807198,
+      "position": 10.290488431876607
+    },
+    {
+      "page": "/en/blog/ai-api-pricing-token-fees-vs-functionality-costs/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 375,
+      "ctr": 0,
+      "position": 30.776
+    },
+    {
+      "page": "/en/blog/multi-model-platform-benefits-applications/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 360,
+      "ctr": 0,
+      "position": 19.56388888888889
+    },
+    {
+      "page": "/en/blog/ai-api-tokens-explained-for-beginners/",
+      "locale": "en",
+      "clicks": 8,
+      "impressions": 327,
+      "ctr": 0.024464831804281346,
+      "position": 6.920489296636085
+    },
+    {
+      "page": "/en/blog/token-consumption-comparison-between-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 5,
+      "impressions": 314,
+      "ctr": 0.01592356687898089,
+      "position": 13.611464968152866
+    },
+    {
+      "page": "/en/blog/understanding-ai-token/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 312,
+      "ctr": 0.003205128205128205,
+      "position": 32.23717948717949
+    },
+    {
+      "page": "/en/token-calculator/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 311,
+      "ctr": 0.003215434083601286,
+      "position": 21.308681672025724
+    },
+    {
+      "page": "/en/blog/ai-api-platforms-vs-chat-tools-for-businesses-and-developers/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 296,
+      "ctr": 0.0033783783783783786,
+      "position": 22.08108108108108
+    },
+    {
+      "page": "/id/blog/membeli-token-ai-pemula/",
+      "locale": "id",
+      "clicks": 14,
+      "impressions": 269,
+      "ctr": 0.05204460966542751,
+      "position": 7.5427509293680295
+    },
+    {
+      "page": "/en/blog/ai-model-pricing-comparison-strategies/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 254,
+      "ctr": 0,
+      "position": 21.114173228346456
+    },
+    {
+      "page": "/en/blog/ai-token-usage-limits/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 225,
+      "ctr": 0.0044444444444444444,
+      "position": 17.604444444444443
+    },
+    {
+      "page": "/en/blog/ai-model-comparison-2026-price-speed-use-cases/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 205,
+      "ctr": 0,
+      "position": 14.648780487804878
+    },
+    {
+      "page": "/en/blog/ai-token-vs-quota-explained/",
+      "locale": "en",
+      "clicks": 3,
+      "impressions": 198,
+      "ctr": 0.015151515151515152,
+      "position": 6.282828282828283
+    },
+    {
+      "page": "/id/token-calculator/",
+      "locale": "id",
+      "clicks": 8,
+      "impressions": 184,
+      "ctr": 0.043478260869565216,
+      "position": 5.510869565217392
+    },
+    {
+      "page": "/id/",
+      "locale": "id",
+      "clicks": 6,
+      "impressions": 183,
+      "ctr": 0.03278688524590164,
+      "position": 8.92896174863388
+    },
+    {
+      "page": "/en/blog/geminiapi-vs-gemina-apps-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 166,
+      "ctr": 0,
+      "position": 6.879518072289157
+    },
+    {
+      "page": "/en/use-cases/",
+      "locale": "en",
+      "clicks": 4,
+      "impressions": 165,
+      "ctr": 0.024242424242424242,
+      "position": 6.430303030303031
+    },
+    {
+      "page": "/en/blog/geminia-api-vs-gemini/",
+      "locale": "en",
+      "clicks": 2,
+      "impressions": 161,
+      "ctr": 0.012422360248447204,
+      "position": 7.0186335403726705
+    },
+    {
+      "page": "/id/blog/token-ai-vs-api-key-pemula/",
+      "locale": "id",
+      "clicks": 2,
+      "impressions": 158,
+      "ctr": 0.012658227848101266,
+      "position": 9.00632911392405
+    },
+    {
+      "page": "/en/blog/ai-api-tokens-explained-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 158,
+      "ctr": 0,
+      "position": 6.563291139240507
+    },
+    {
+      "page": "/en/blog/ai-api-tokens-explained-for-beginners/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 156,
+      "ctr": 0.00641025641025641,
+      "position": 6.512820512820513
+    },
+    {
+      "page": "/vi/blog/understanding-ai-tokens-a-beginners-guide/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 143,
+      "ctr": 0.006993006993006993,
+      "position": 35.19580419580419
+    },
+    {
+      "page": "/id/blog/harga-token-claude-antropik-api/",
+      "locale": "id",
+      "clicks": 3,
+      "impressions": 141,
+      "ctr": 0.02127659574468085,
+      "position": 7.865248226950355
+    },
+    {
+      "page": "/vi/blog/ai-token-usage-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 5,
+      "impressions": 133,
+      "ctr": 0.03759398496240601,
+      "position": 12.61654135338346
+    },
+    {
+      "page": "/vi/blog/ai-token-usage-limits/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 133,
+      "ctr": 0.007518796992481203,
+      "position": 12.902255639097744
+    },
+    {
+      "page": "/id/blog/membeli-token-ai-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 123,
+      "ctr": 0,
+      "position": 5.642276422764228
+    },
+    {
+      "page": "/id/blog/membeli-token-ai-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 123,
+      "ctr": 0,
+      "position": 5.642276422764228
+    },
+    {
+      "page": "/id/blog/membeli-token-ai-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 123,
+      "ctr": 0,
+      "position": 5.642276422764228
+    },
+    {
+      "page": "/en/blog/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 121,
+      "ctr": 0,
+      "position": 7.603305785123967
+    },
+    {
+      "page": "/en/blog/ai-token-management-for-enterprises/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 118,
+      "ctr": 0.00847457627118644,
+      "position": 25.847457627118644
+    },
+    {
+      "page": "/es/blog/obtener-clave-api-chatgpt-paso-a-paso/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 116,
+      "ctr": 0,
+      "position": 9.112068965517242
+    },
+    {
+      "page": "/es/blog/que-es-chatgpt-work/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 111,
+      "ctr": 0,
+      "position": 15.315315315315315
+    },
+    {
+      "page": "/en/blog/local-ai-vs-cloud-ai-same-job-comparison/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 107,
+      "ctr": 0.009345794392523364,
+      "position": 8.028037383177569
+    },
+    {
+      "page": "/en/blog/understanding-ai-token-basics-for-a-smarter-future/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 107,
+      "ctr": 0,
+      "position": 66.45794392523365
+    },
+    {
+      "page": "/vi/chatgpt-api/",
+      "locale": "en",
+      "clicks": 3,
+      "impressions": 105,
+      "ctr": 0.02857142857142857,
+      "position": 15.876190476190477
+    },
+    {
+      "page": "/en/blog/ai-token-input-output-explanation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 101,
+      "ctr": 0,
+      "position": 8.376237623762377
+    },
+    {
+      "page": "/id/beginners-guide/",
+      "locale": "id",
+      "clicks": 5,
+      "impressions": 92,
+      "ctr": 0.05434782608695652,
+      "position": 9.08695652173913
+    },
+    {
+      "page": "/es/token-calculator/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 91,
+      "ctr": 0.01098901098901099,
+      "position": 12.714285714285714
+    },
+    {
+      "page": "/en/blog/affordable-ai-token-plans-for-business/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 91,
+      "ctr": 0,
+      "position": 38.967032967032964
+    },
+    {
+      "page": "/vi/blog/ai-token-input-output-explanation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 90,
+      "ctr": 0,
+      "position": 11.988888888888889
+    },
+    {
+      "page": "/id/blog/tidak-panik-ketika-token-ai-anda-habis-panduan-langkah-demi-langkah/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 5.318181818181818
+    },
+    {
+      "page": "/en/user-guide/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 86,
+      "ctr": 0.011627906976744186,
+      "position": 6.313953488372093
+    },
+    {
+      "page": "/en/blog/ai-token-pricing-models-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 46.421052631578945
+    },
+    {
+      "page": "/id/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 73,
+      "ctr": 0.0136986301369863,
+      "position": 7.698630136986301
+    },
+    {
+      "page": "/en/blog/understanding-ai-tokens-beginners-guide-api-token-mechanics/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 29.232876712328768
+    },
+    {
+      "page": "/vi/blog/gemini-token-pricing-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 3,
+      "impressions": 72,
+      "ctr": 0.041666666666666664,
+      "position": 6.291666666666667
+    },
+    {
+      "page": "/es/blog/comparacion-del-consumo-de-tokens-entre-chatgpt-claude-y-gemini/",
+      "locale": "es",
+      "clicks": 2,
+      "impressions": 72,
+      "ctr": 0.027777777777777776,
+      "position": 7.347222222222222
+    },
+    {
+      "page": "/es/blog/how-to-set-up-hermes-agent-beginner-guide-2026/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 72,
+      "ctr": 0,
+      "position": 16.041666666666664
+    },
+    {
+      "page": "/en/compliance/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 71,
+      "ctr": 0,
+      "position": 24.12676056338028
+    },
+    {
+      "page": "/en/blog/what-is-openrouter-ai-gateway/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 70,
+      "ctr": 0,
+      "position": 22.557142857142857
+    },
+    {
+      "page": "/vi/blog/claude-api-vs-claude/",
+      "locale": "en",
+      "clicks": 3,
+      "impressions": 65,
+      "ctr": 0.046153846153846156,
+      "position": 6.4
+    },
+    {
+      "page": "/en/beginners-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 65,
+      "ctr": 0,
+      "position": 5.2615384615384615
+    },
+    {
+      "page": "/es/blog/comprendiendo-la-interfaz-de-pantalla-para-uso-de-tokens-ai/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 61,
+      "ctr": 0.01639344262295082,
+      "position": 9.836065573770492
+    },
+    {
+      "page": "/vi/blog/get-chatgpt-api-key-beginners-guide/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 58,
+      "ctr": 0.017241379310344827,
+      "position": 8.46551724137931
+    },
+    {
+      "page": "/vi/blog/calculate-ai-token-costs-business-2024/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 57,
+      "ctr": 0,
+      "position": 14.421052631578947
+    },
+    {
+      "page": "/en/blog/ai-tokens-api-keys-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 56,
+      "ctr": 0,
+      "position": 4.410714285714286
+    },
+    {
+      "page": "/en/blog/ai-token-usage-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 5,
+      "impressions": 51,
+      "ctr": 0.09803921568627451,
+      "position": 23.058823529411764
+    },
+    {
+      "page": "/id/blog/kenapa-claude-terpotong-tengah-jalan/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 6.470588235294118
+    },
+    {
+      "page": "/en/gemini-api/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0,
+      "position": 23.195652173913043
+    },
+    {
+      "page": "/vi/blog/claude-token-pricing-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 3,
+      "impressions": 45,
+      "ctr": 0.06666666666666667,
+      "position": 7.644444444444445
+    },
+    {
+      "page": "/id/blog/what-is-gpt-image-2-5-sunburst-flare/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 45,
+      "ctr": 0.022222222222222223,
+      "position": 6.022222222222222
+    },
+    {
+      "page": "/en/blog/chatgpt-vs-claude-vs-gemini-ai-models-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 20.931818181818183
+    },
+    {
+      "page": "/vi/blog/calculating-ai-token-costs/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 43,
+      "ctr": 0,
+      "position": 30.41860465116279
+    },
+    {
+      "page": "/id/blog/how-to-set-up-hermes-agent-beginner-guide-2026/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 41,
+      "ctr": 0,
+      "position": 7.536585365853658
+    },
+    {
+      "page": "/id/blog/how-to-build-ai-agency-with-codex-automation/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 9.75
+    },
+    {
+      "page": "/id/blog/mengerti-penggunaan-token-ai/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 6.025
+    },
+    {
+      "page": "/en/blog/chatgpt-api-vs-chatgpt/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 8.789473684210527
+    },
+    {
+      "page": "/en/blog/ai-token-pricing-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 10.833333333333334
+    },
+    {
+      "page": "/vi/blog/understanding-ai-token/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 43.916666666666664
+    },
+    {
+      "page": "/en/ai-trends/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 35,
+      "ctr": 0.02857142857142857,
+      "position": 7.8
+    },
+    {
+      "page": "/en/blog/ai-token-vs-quota-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 4.285714285714286
+    },
+    {
+      "page": "/en/blog/ai-token-vs-quota-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 4.285714285714286
+    },
+    {
+      "page": "/en/blog/ai-token-vs-quota-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 4.285714285714286
+    },
+    {
+      "page": "/vi/blog/token-estimation-comparison-chatgpt-claude-gemini/",
+      "locale": "en",
+      "clicks": 2,
+      "impressions": 34,
+      "ctr": 0.058823529411764705,
+      "position": 8.941176470588236
+    },
+    {
+      "page": "/en/blog/what-is-intent-md-claude-code-ai-native-sdlc/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 7.764705882352941
+    },
+    {
+      "page": "/es/beginners-guide/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 11.735294117647058
+    },
+    {
+      "page": "/es/blog/how-to-automate-business-workflow-with-codex/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 9.205882352941176
+    },
+    {
+      "page": "/id/blog/mendapatkan-kunci-api-chatgpt-panduan-langkah-demi-langkah/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 7.794117647058823
+    },
+    {
+      "page": "/en/blog/ai-token-counting-system-prompt/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 12.272727272727273
+    },
+    {
+      "page": "/en/blog/buying-ai-tokens-for-personal-use/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 8.545454545454547
+    },
+    {
+      "page": "/en/blog/buying-ai-tokens-for-personal-use/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 8.545454545454547
+    },
+    {
+      "page": "/en/blog/gemini-token-pricing-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 9.636363636363637
+    },
+    {
+      "page": "/vi/blog/ai-token-price-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 20.93548387096774
+    },
+    {
+      "page": "/vi/blog/prompt-writing-and-ai-token-costs/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 6.166666666666667
+    },
+    {
+      "page": "/en/blog/how-to-build-ai-video-generator-reduce-cost-seedance/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 23.413793103448278
+    },
+    {
+      "page": "/es/blog/what-is-intent-md-claude-code-ai-native-sdlc/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 5.068965517241379
+    },
+    {
+      "page": "/es/gemini-api/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 32.758620689655174
+    },
+    {
+      "page": "/vi/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 11.413793103448276
+    },
+    {
+      "page": "/vi/beginners-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 5.25
+    },
+    {
+      "page": "/es/blog/comparativa-proveedores-tokens-inteligencia-artificial/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 6.1923076923076925
+    },
+    {
+      "page": "/id/blog/gemin-api-vs-gemini/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 8.038461538461538
+    },
+    {
+      "page": "/vi/blog/ai-tokens-api-keys-for-beginners/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 0.04,
+      "position": 8.64
+    },
+    {
+      "page": "/en/api-compare/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 13.12
+    },
+    {
+      "page": "/es/blog/tokens-de-api-para-la-inteligencia-artificial/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 13.88
+    },
+    {
+      "page": "/vi/blog/geminia-api-vs-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 5.72
+    },
+    {
+      "page": "/vi/blog/how-to-build-reliable-ai-agent-skills/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 10.68
+    },
+    {
+      "page": "/vi/claude-api/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 19.88
+    },
+    {
+      "page": "/en/blog/ai-token-prepayment-postpayment/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 5.625
+    },
+    {
+      "page": "/id/blog/apa-itu-chatgpt-work",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 7.958333333333333
+    },
+    {
+      "page": "/en/blog/how-to-build-ai-agency-with-codex-automation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 20.869565217391305
+    },
+    {
+      "page": "/es/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 3.739130434782609
+    },
+    {
+      "page": "/es/blog/geminia-api-vs-gemini/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 6.434782608695652
+    },
+    {
+      "page": "/es/blog/chatgpt-api-precio-suscripcion-comparacion/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.045454545454545456,
+      "position": 8
+    },
+    {
+      "page": "/es/blog/bajar-gastos-token-ia-metodos-eficientes/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 24.227272727272727
+    },
+    {
+      "page": "/en/blog/choosing-api-proxy-platforms-comprehensive-guide/",
+      "locale": "en",
+      "clicks": 4,
+      "impressions": 21,
+      "ctr": 0.19047619047619047,
+      "position": 29.80952380952381
+    },
+    {
+      "page": "/en/blog/ai-token-cost-for-1000-word-article/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 9.476190476190476
+    },
+    {
+      "page": "/en/blog/chatgpt-api-for-beginners-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 33.61904761904762
+    },
+    {
+      "page": "/en/blog/optimizing-ai-driven-web-development-lowering-costs-modern-web-guidance/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 23
+    },
+    {
+      "page": "/es/blog/openrouter-vs-api-directo-comparacion/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 14.714285714285714
+    },
+    {
+      "page": "/id/blog/perbandingan-konsumsi-token-chatgpt-claude-gemini/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 0.05,
+      "position": 5.9
+    },
+    {
+      "page": "/en/blog/ai-tokens-english-chinese-differences/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 9.15
+    },
+    {
+      "page": "/es/blog/comprendiendo-tokens-de-inteligencia-artificial/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 21.65
+    },
+    {
+      "page": "/es/blog/entendiendo-tokens-vs-cuotas-para-principiantes/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 8.05
+    },
+    {
+      "page": "/es/chatgpt-api/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 26.2
+    },
+    {
+      "page": "/id/blog/how-to-automate-business-workflow-with-codex/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 8.55
+    },
+    {
+      "page": "/vi/blog/understanding-ai-tokens-beginners-guide-tokenization-ai-apis/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 75.8
+    },
+    {
+      "page": "/es/blog/entendiendo-input-token-vs-output-token/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 19,
+      "ctr": 0.05263157894736842,
+      "position": 4.473684210526316
+    },
+    {
+      "page": "/en/blog/buying-ai-tokens-for-personal-use/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 8.68421052631579
+    },
+    {
+      "page": "/en/blog/how-to-automate-business-workflow-with-codex/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 14.473684210526315
+    },
+    {
+      "page": "/es/blog/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 11.789473684210526
+    },
+    {
+      "page": "/vi/blog/ai-token-usage-dashboard-interpreter/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 19.05263157894737
+    },
+    {
+      "page": "/es/blog/claudio-api-para-principiantes/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 18,
+      "ctr": 0.05555555555555555,
+      "position": 8.555555555555555
+    },
+    {
+      "page": "/en/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 6.833333333333333
+    },
+    {
+      "page": "/en/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 6.833333333333333
+    },
+    {
+      "page": "/es/blog/entendiendo-gemini-api-y-gemini-apps/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 8.166666666666668
+    },
+    {
+      "page": "/id/blog/menghitung-penggunaan-token-ai/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 7.722222222222222
+    },
+    {
+      "page": "/vi/blog/ai-token-pricing-structures-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 37.72222222222222
+    },
+    {
+      "page": "/en/chatgpt-api/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 13.529411764705882
+    },
+    {
+      "page": "/es/user-guide/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 8.529411764705882
+    },
+    {
+      "page": "/id/blog/apa-itu-chatgpt-work/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 8.823529411764707
+    },
+    {
+      "page": "/vi/blog/claud-api-vs-chat-version-use-cases/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 15.529411764705882
+    },
+    {
+      "page": "/es/blog/ai-token-Consumption-per-chat-session/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 12.235294117647058
+    },
+    {
+      "page": "/es/blog/elegir-plataforma-tokens-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.875
+    },
+    {
+      "page": "/id/blog/local-ai-vs-cloud-ai-same-job-comparison/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "page": "/id/gemini-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.75
+    },
+    {
+      "page": "/en/blog/how-to-cut-llm-api-costs-cheaper-model-strategy/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 22.666666666666668
+    },
+    {
+      "page": "/id/use-cases/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 25.866666666666667
+    },
+    {
+      "page": "/vi/blog/ai-token-provider-comparison-prices/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 28.333333333333332
+    },
+    {
+      "page": "/vi/blog/token-consumption-comparison-between-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 7.266666666666667
+    },
+    {
+      "page": "/en/contact/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 6.071428571428571
+    },
+    {
+      "page": "/vi/token-calculator/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 16.07142857142857
+    },
+    {
+      "page": "/en/blog/ai-token-vs-points-pricing-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 9.142857142857142
+    },
+    {
+      "page": "/en/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 5.928571428571429
+    },
+    {
+      "page": "/en/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 5.928571428571429
+    },
+    {
+      "page": "/en/blog/navigating-legal-risks-compliance-ai-token-usage/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 10.428571428571429
+    },
+    {
+      "page": "/vi/blog/ai-token-pricing-models-comparison/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 8.153846153846153
+    },
+    {
+      "page": "/en/blog/calculating-ai-token-costs-made-easy/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 14.76923076923077
+    },
+    {
+      "page": "/es/blog/ai-infrastructure-investment-by-tech-giants/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 25.692307692307693
+    },
+    {
+      "page": "/vi/blog/ai-tokens-english-chinese-differences/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 4.846153846153847
+    },
+    {
+      "page": "/vi/blog/calculating-ai-token-costs-for-small-businesses/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 32.15384615384615
+    },
+    {
+      "page": "/vi/blog/operrouter-vs-direct-api-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 18.692307692307693
+    },
+    {
+      "page": "/es/blog/claudes-api-vs-chat-version-uso/",
+      "locale": "es",
+      "clicks": 2,
+      "impressions": 12,
+      "ctr": 0.16666666666666666,
+      "position": 6.583333333333333
+    },
+    {
+      "page": "/en/blog/understanding-ai-tokens-beginners-guide-tokenization-ai-apis/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 6.333333333333333
+    },
+    {
+      "page": "/en/blog/ai-token-provider-comparison-prices-features-use-cases/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 3.9166666666666665
+    },
+    {
+      "page": "/es/ai-trends/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 21.583333333333332
+    },
+    {
+      "page": "/es/blog/chatgpt-api-vs-chatgpt/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 7.083333333333333
+    },
+    {
+      "page": "/vi/blog/ai-token-conversion-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 19.166666666666668
+    },
+    {
+      "page": "/vi/blog/tai-sao-claude-bi-ngat-giua-chung/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 6.916666666666667
+    },
+    {
+      "page": "/en/blog/how-much-does-it-cost-to-self-host-a-frontier-ai-model/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 6.636363636363637
+    },
+    {
+      "page": "/es/blog/como-dejar-de-desperdiciar-creditos-de-ia-ingenieria-de-prompts/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.636363636363637
+    },
+    {
+      "page": "/es/blog/que-es-el-token-de-inteligencia-artificial/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 12.636363636363637
+    },
+    {
+      "page": "/id/blog/mengerti-token-api-ai-panduan-untuk-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 5.2727272727272725
+    },
+    {
+      "page": "/id/blog/perbandingan-model-ai-harga-kecepatan-aplikasi/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/id/blog/what-is-meta-muse-personal-agent-vs-openclaw/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 11.636363636363637
+    },
+    {
+      "page": "/vi/blog/ai-token-cost-for-1000-word-article/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 5.545454545454546
+    },
+    {
+      "page": "/vi/blog/ai-token-provider-comparison-prices-features-use-cases/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/en/blog/get-chatgpt-api-key-beginners-guide/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 10
+    },
+    {
+      "page": "/es/blog/local-ai-vs-cloud-ai-same-job-comparison/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 6.6
+    },
+    {
+      "page": "/es/use-cases/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 10.6
+    },
+    {
+      "page": "/vi/blog/chatgpt-api-vs-chatgpt/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.4
+    },
+    {
+      "page": "/vi/blog/what-is-meta-muse-personal-agent-vs-openclaw/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/vi/blog/ai-token-management-for-enterprises/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 7.333333333333333
+    },
+    {
+      "page": "/en/blog/prompt-writing-and-ai-token-costs/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 8.11111111111111
+    },
+    {
+      "page": "/en/blog/tokenization-in-ai-comparison-of-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 5.888888888888889
+    },
+    {
+      "page": "/en/blog/what-is-gemini-4-argon-1m-token-output/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.777777777777778
+    },
+    {
+      "page": "/id/blog/memahami-mekanisme-token-ai/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.444444444444445
+    },
+    {
+      "page": "/id/blog/menghitung-biaya-token-ai-panduan-pengantar/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/es/blog/how-to-use-chatgpt-work-agents-md-guide/",
+      "locale": "es",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 5
+    },
+    {
+      "page": "/id/blog/comparasi-token-ai-harga/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 7.875
+    },
+    {
+      "page": "/es/blog/entendiendo-los-modelos-de-precios-de-tokens-ai/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 18.875
+    },
+    {
+      "page": "/es/blog/long-conversations-ai-tokens/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "page": "/id/blog/memahami-token-ai-dasar-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 11.75
+    },
+    {
+      "page": "/id/blog/mengenal-token-ai-untuk-pemula-panduan-lengkap/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7.25
+    },
+    {
+      "page": "/id/blog/why-ai-compute-is-so-expensive-gpu-economy-explained/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.125
+    },
+    {
+      "page": "/en/blog/understanding-ai-tokens-a-beginners-guide/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 6.714285714285714
+    },
+    {
+      "page": "/vi/blog/how-to-automate-business-workflow-with-codex/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 4.428571428571429
+    },
+    {
+      "page": "/vi/gemini-api/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 6.857142857142857
+    },
+    {
+      "page": "/en/blog/ai-api-tokens-explained-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.714285714285714
+    },
+    {
+      "page": "/en/blog/ai-token-price-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.428571428571429
+    },
+    {
+      "page": "/en/blog/calculate-ai-token-costs-2026-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.571428571428571
+    },
+    {
+      "page": "/en/blog/how-to-replace-ai-subscription-stack-with-open-source-tools/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.714285714285714
+    },
+    {
+      "page": "/en/blog/operrouter-vs-direct-api-comparison/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.714285714285714
+    },
+    {
+      "page": "/en/blog/why-ai-compute-is-so-expensive-gpu-economy-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.428571428571429
+    },
+    {
+      "page": "/es/blog/how-to-build-realtime-voice-ai-agent-with-gemini-live-api/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.857142857142857
+    },
+    {
+      "page": "/es/blog/utilizando-chatgpt-api-para-principiantes/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.714285714285714
+    },
+    {
+      "page": "/es/blog/what-is-gpt-image-2-5-sunburst-flare/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 23.714285714285715
+    },
+    {
+      "page": "/id/blog/chatgpt-api-pricing-vs-subscription-cost-difference/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/id/blog/harga-token-claude-antropik-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.571428571428571
+    },
+    {
+      "page": "/id/blog/harga-token-claude-antropik-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.571428571428571
+    },
+    {
+      "page": "/id/blog/how-to-replace-ai-subscription-stack-with-open-source-tools/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.428571428571429
+    },
+    {
+      "page": "/id/blog/mengapa-token-ai-sering-kosong/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 17.428571428571427
+    },
+    {
+      "page": "/id/claude-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 13.285714285714286
+    },
+    {
+      "page": "/id/user-guide/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 19.857142857142858
+    },
+    {
+      "page": "/vi/blog/tokenization-in-ai-comparison-of-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 2,
+      "impressions": 6,
+      "ctr": 0.3333333333333333,
+      "position": 6.333333333333333
+    },
+    {
+      "page": "/en/blog/chrome-ai-api-costs-token-management/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/en/blog/optimize-ai-api-costs-chrome-devtools-automation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "page": "/en/claude-api/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 43.833333333333336
+    },
+    {
+      "page": "/es/blog/calculando-costos-de-tokens-para-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 10.833333333333334
+    },
+    {
+      "page": "/es/blog/comparacion-de-modelos-de-inteligencia-artificial-para-2026/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 13.166666666666666
+    },
+    {
+      "page": "/es/blog/usando-documentos-confidenciales-en-apis-de-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 5.166666666666667
+    },
+    {
+      "page": "/id/chatgpt-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "page": "/vi/blog/ai-token-beginner-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 19.833333333333332
+    },
+    {
+      "page": "/vi/blog/ai-token-vs-quota-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 1.1666666666666667
+    },
+    {
+      "page": "/vi/blog/calculating-ai-token-costs-made-easy/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "page": "/vi/blog/chatgpt-work-la-gi/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "/id/blog/how-to-build-ai-video-generator-reduce-cost-seedance/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 7.2
+    },
+    {
+      "page": "/vi/blog/ai-token-prepayment-postpayment/",
+      "locale": "en",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 5.2
+    },
+    {
+      "page": "/es/blog/precio-apis-inteligencia-artificial/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/es/blog/token-estimacion-chatgpt-claude-gemini/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/es/blog/tokenizacion-en-ai-comparacion-de-chatgpt-claude-y-gemini/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.6
+    },
+    {
+      "page": "/id/blog/clauede-api-vs-chat-version/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.8
+    },
+    {
+      "page": "/id/blog/how-to-avoid-hitting-ai-token-usage-limits/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "page": "/id/blog/menghitung-biaya-token-ai-dijelaskan-dengan-sederhana/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.4
+    },
+    {
+      "page": "/id/blog/self-hosted-ai-stack-guide/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "/vi/blog/ai-api-data-retention-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/vi/blog/ai-token-consumption-per-chat-session/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.4
+    },
+    {
+      "page": "/vi/blog/claude-api-usage-and-cost-metrics-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.6
+    },
+    {
+      "page": "/id/blog/mengerti-konsep-ai-token-definisi-dan-signifikannya/",
+      "locale": "id",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 4.5
+    },
+    {
+      "page": "/en/blog/ai-token-cost-calculation-simplified/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.75
+    },
+    {
+      "page": "/en/blog/finding-high-value-ai-models-selection-criteria/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "page": "/en/blog/saving-ai-token-costs-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 19.75
+    },
+    {
+      "page": "/en/blog/what-altmans-token-forecast-means-for-your-ai-startup/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.75
+    },
+    {
+      "page": "/es/blog/como-calcular-costos-tokens-ia-proyecto-2026/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.25
+    },
+    {
+      "page": "/es/blog/por-que-claude-code-cline-codex-cobran-tan-diferente-misma-tarea/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.25
+    },
+    {
+      "page": "/id/blog/harga-token-gemini-panduan-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/id/blog/konversi-token-ai-panduan-lengkap/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "/id/blog/mengerti-biaya-model-dan-izin-sebelum-menggunakan-claude-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.75
+    },
+    {
+      "page": "/id/blog/tokenisasi-dan-dampaknya-pada-pasar-keuangan/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.25
+    },
+    {
+      "page": "/vi/api-compare/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 11.5
+    },
+    {
+      "page": "/vi/blog/choosing-ai-models-by-purpose/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/vi/blog/how-to-stop-wasting-ai-credits-prompt-engineering-tips/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "/vi/blog/saving-ai-token-costs-beginners-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/vi/blog/why-ai-agent-trends-all-lead-back-to-token-budget/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/vi/blog/why-claude-code-cline-codex-bill-so-differently-for-the-same-task/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/en/blog/ai-token-conversion-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/en/blog/calculate-ai-token-costs-business-2024/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.3333333333333335
+    },
+    {
+      "page": "/en/blog/cheap-ai-tokens-total-cost-calculations/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.3333333333333335
+    },
+    {
+      "page": "/en/blog/how-to-avoid-hitting-ai-token-usage-limits/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "page": "/en/blog/self-hosted-ai-stack-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "page": "/en/blog/software-factories-ai-agent-platform-comparison-2026/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "page": "/en/blog/token-consumption-comparison-between-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 2.666666666666667
+    },
+    {
+      "page": "/en/blog/token-consumption-comparison-between-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 2.666666666666667
+    },
+    {
+      "page": "/en/blog/token-consumption-comparison-between-chatgpt-claude-and-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 2.666666666666667
+    },
+    {
+      "page": "/en/blog/understanding-ai-token-usage-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/en/blog/understanding-ai-token-usage-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/en/blog/understanding-tokenization-in-finance/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "/en/blog/what-is-meta-muse-personal-agent-vs-openclaw/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.666666666666667
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "page": "/en/blog/why-does-claude-keep-cutting-off-mid-conversation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "page": "/es/api-compare/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 39.666666666666664
+    },
+    {
+      "page": "/es/blog/como-openai-anthropic-google-calculan-costos-tokens-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/es/blog/conversacion-de-tokens-ai-guia-integral/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.666666666666668
+    },
+    {
+      "page": "/es/blog/por-que-el-prompt-caching-puede-subir-tu-factura-de-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 1.3333333333333333
+    },
+    {
+      "page": "/es/blog/proveedores-de-tokens-de-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.666666666666668
+    },
+    {
+      "page": "/es/blog/what-is-meta-muse-personal-agent-vs-openclaw/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "page": "/es/compliance/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "page": "/id/blog/ai-token-vs-points-pricing-comparison/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 21.666666666666668
+    },
+    {
+      "page": "/id/blog/harga-token-claude-antropik-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "page": "/vi/blog/gemini-3-8-live-vs-extended-thinking-voice-agent/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 37.666666666666664
+    },
+    {
+      "page": "/vi/blog/understanding-ai-tokens-developers-guide-managing-api-costs/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "page": "/en/blog/ai-agent-autonomous-cyberattack-huggingface/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 21
+    },
+    {
+      "page": "/en/blog/ai-api-reseller-legal-responsibility/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "/en/blog/calculating-ai-token-costs/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/en/blog/how-to-build-realtime-voice-ai-agent-with-gemini-live-api/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 51
+    },
+    {
+      "page": "/en/blog/taiwan-companies-ai-api-legal-risks-and-responsibilities/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/en/blog/taiwan-pdpa-ai-api-integration-compliance/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/en/blog/token-estimation-comparison-chatgpt-claude-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
+      "page": "/en/blog/why-long-conversations-use-more-ai-tokens/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "/en/blog/why-prompt-caching-can-increase-your-ai-bill/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/es/blog/comparar-precio-token-ai-con-precision/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "/es/blog/entendiendo-tokens-de-ia-y-claves-api/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "/es/blog/guardar-costos-de-tokens-ai-guia-para-principiantes/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/es/blog/how-to-replace-ai-subscription-stack-with-open-source-tools/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/es/blog/optimizando-costos-de-ia-con-guia-web-moderna/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "/es/blog/self-hosted-ai-stack-guide/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "page": "/es/contact/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/id/blog/ai-token-per-chat-session/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/id/blog/chatgpt-api-vs-chatgpt/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/id/blog/geminia-api-vs-geminia-apps-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/id/blog/how-much-does-it-cost-to-self-host-a-frontier-ai-model/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "/id/blog/membandingkan-harga-token-ai-dengan-akurat/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 2.5
+    },
+    {
+      "page": "/id/blog/why-claude-code-cline-codex-bill-so-differently-for-the-same-task/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "/vi/blog/how-to-set-up-hermes-agent-beginner-guide-2026/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "/vi/terms/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "/vi/user-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 18
+    },
+    {
+      "page": "/en/blog/claude-token-pricing-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/en/blog/affordable-ai-token-plans-for-business/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/en/blog/affordable-ai-token-plans-for-business/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/en/blog/affordable-ai-token-plans-for-business/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/en/blog/ai-api-data-retention-explained/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/en/blog/ai-token-consumption-per-chat-session/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/en/blog/ai-token-usage-control/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/en/blog/claude-token-pricing-guide-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 14
+    },
+    {
+      "page": "/en/blog/geminia-api-vs-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/en/blog/geminia-api-vs-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/en/blog/geminia-api-vs-gemini/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/en/blog/google-io-2026-web-updates-ai-api-token-cost-optimization/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/en/blog/gpt-token-pricing-for-ai-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/en/blog/how-to-build-ai-agency-with-codex-automation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/en/blog/how-to-build-ai-agency-with-codex-automation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/en/blog/how-to-build-ai-agency-with-codex-automation/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/en/blog/how-to-build-reliable-ai-agent-skills/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 87
+    },
+    {
+      "page": "/en/blog/how-to-reduce-ai-token-costs-lessons-from-1486-experiment/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/en/blog/how-to-set-up-hermes-agent-beginner-guide-2026/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/en/blog/how-to-stop-wasting-ai-credits-prompt-engineering-tips/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/en/blog/microsoft-tokeneconomizer-ai-coding-agent-token-waste/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/en/blog/multi-model-platform-benefits-applications/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/en/blog/multi-model-platform-benefits-applications/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/en/blog/understanding-ai-token-basics-and-cost-control/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/en/blog/why-ai-filmmaking-cost-depends-on-retries/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/es/blog/claud-code-token-cost-optimizacion/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/es/blog/como-crear-ai-agent-skills-confiables/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/es/blog/como-las-herramientas-de-ia-de-google-io-2026-podrian-impactar-en-tus-costos-de-tokens-de-ia/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/es/blog/debate-software-factories-plataformas-ia-2026/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/es/blog/entendiendo-modelos-precios-tokens-inteligencia-artificial/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/es/blog/enviar-datos-clientes-api-ai/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/es/blog/geminia-api-vs-gemini/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/es/blog/geminia-api-vs-gemini/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/es/blog/geminia-api-vs-gemini/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/es/blog/optimizacion-costos-ia-chrome-devtools-google-io/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 16
+    },
+    {
+      "page": "/es/blog/plataformas-de-multiples-modelos-ventajas-y-aplicaciones/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/es/blog/por-que-computacion-ia-es-tan-cara-economia-gpu/",
+      "locale": "es",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/id/api-compare/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/id/blog/harga-token-claude-antropik-api",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "/id/blog/how-to-build-realtime-voice-ai-agent-with-gemini-live-api/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/id/blog/infrastructure-ai-investasi-dan-teknologi-besar/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "page": "/id/blog/manajemen-token-ai-bisnis/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/id/blog/mengerti-harga-token-gpt-untuk-pemula/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "/id/blog/mengoptimalkan-pengembangan-web-berbasis-ai-mengurangi-biaya-melalui-panduan-web-modern/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "/id/blog/perbandingan-chatgpt-claude-gemini-pemula-ai/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "/id/blog/perbandingan-penyedia-token-ai-harga-fitur-dan-kasus-penggunaan/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/id/blog/token-ai-vs-kuota-dalam-bisnis-inteligensia-artificial/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/id/compliance/",
+      "locale": "id",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    },
+    {
+      "page": "/vi/blog/ai-api-reseller-legal-responsibility/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/vi/blog/ai-api-tokens-explained-for-beginners/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/vi/blog/ai-apis-and-legal-contracts/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/vi/blog/confidential-documents-ai-apis-risks-precautions/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/vi/blog/determining-ai-token-budget-for-content-marketing/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "/vi/blog/gemini-3-8-flash-tts-voice-cloning-guide/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/vi/use-cases/",
+      "locale": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    }
+  ]
+}

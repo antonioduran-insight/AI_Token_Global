@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "siteUrl": "aitoken.global",
+    "snapshotDate": "2026-11-30",
+    "rangeDays": 30,
+    "dataSource": "ga4"
+  },
+  "rows": [
+    {
+      "event": "user_engagement",
+      "count": 151,
+      "users": 59,
+      "custom": false
+    },
+    {
+      "event": "page_view",
+      "count": 120,
+      "users": 56,
+      "custom": false
+    },
+    {
+      "event": "session_start",
+      "count": 85,
+      "users": 58,
+      "custom": false
+    },
+    {
+      "event": "first_visit",
+      "count": 53,
+      "users": 53,
+      "custom": false
+    },
+    {
+      "event": "click",
+      "count": 25,
+      "users": 9,
+      "custom": false
+    },
+    {
+      "event": "cta_get_started",
+      "count": 25,
+      "users": 5,
+      "custom": true
+    },
+    {
+      "event": "scroll",
+      "count": 24,
+      "users": 18,
+      "custom": false
+    },
+    {
+      "event": "calculator_used",
+      "count": 1,
+      "users": 1,
+      "custom": true
+    }
+  ]
+}

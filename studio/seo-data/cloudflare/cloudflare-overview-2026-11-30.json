@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "siteUrl": "aitoken.global",
+    "snapshotDate": "2026-11-30",
+    "rangeDays": 30,
+    "dataSource": "cloudflare"
+  },
+  "current": {
+    "visits": 930,
+    "pageViews": 1010,
+    "medianLoadMs": 1935
+  },
+  "previous": {
+    "visits": 680,
+    "pageViews": 940,
+    "medianLoadMs": 2091
+  }
+}
