@@ -1,0 +1,32 @@
+{
+  "siteUrl": "aitoken.global",
+  "snapshotDate": "2026-12-07",
+  "rangeDays": 30,
+  "dataSource": "gsc",
+  "rows": [
+    {
+      "locale": "id",
+      "label": "Indonesia",
+      "clicks": 46,
+      "impressions": 2398,
+      "ctr": 0.019182652210175146,
+      "avgPosition": 7.6572143452877395
+    },
+    {
+      "locale": "en",
+      "label": "English",
+      "clicks": 88,
+      "impressions": 11547,
+      "ctr": 0.007621027106607777,
+      "avgPosition": 16.559539274270374
+    },
+    {
+      "locale": "es",
+      "label": "Español",
+      "clicks": 15,
+      "impressions": 1811,
+      "ctr": 0.008282716731087797,
+      "avgPosition": 12.622860298177802
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "siteUrl": "aitoken.global",
+    "snapshotDate": "2026-12-07",
+    "rangeDays": 30,
+    "dataSource": "ga4"
+  },
+  "locales": [
+    {
+      "locale": "en",
+      "label": "English",
+      "current": {
+        "users": 41,
+        "engagedSessions": 43,
+        "engagementRate": 0.6935483870967742,
+        "avgEngagementSeconds": 51
+      },
+      "previous": {
+        "users": 69,
+        "engagedSessions": 84,
+        "engagementRate": 0.8484848484848485,
+        "avgEngagementSeconds": 25
+      },
+      "topPage": "/en/",
+      "topChannel": "Organic Search"
+    },
+    {
+      "locale": "es",
+      "label": "Español",
+      "current": {
+        "users": 5,
+        "engagedSessions": 5,
+        "engagementRate": 1,
+        "avgEngagementSeconds": 65
+      },
+      "previous": {
+        "users": 9,
+        "engagedSessions": 8,
+        "engagementRate": 0.8888888888888888,
+        "avgEngagementSeconds": 45
+      },
+      "topPage": "/es/blog/comparacion-del-consumo-de-tokens-entre-chatgpt-claude-y-gemini/",
+      "topChannel": "Organic Search"
+    },
+    {
+      "locale": "id",
+      "label": "Indonesia",
+      "current": {
+        "users": 24,
+        "engagedSessions": 21,
+        "engagementRate": 0.7777777777777778,
+        "avgEngagementSeconds": 20
+      },
+      "previous": {
+        "users": 23,
+        "engagedSessions": 21,
+        "engagementRate": 0.8076923076923077,
+        "avgEngagementSeconds": 37
+      },
+      "topPage": "/id/api-compare/",
+      "topChannel": "Organic Search"
+    }
+  ]
+}

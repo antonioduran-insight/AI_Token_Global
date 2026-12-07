@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "siteUrl": "aitoken.global",
+    "snapshotDate": "2026-12-07",
+    "rangeDays": 30,
+    "dataSource": "cloudflare"
+  },
+  "rows": [
+    {
+      "referrer": "Direct / none",
+      "visits": 810
+    },
+    {
+      "referrer": "www.google.com",
+      "visits": 220
+    },
+    {
+      "referrer": "m.baidu.com",
+      "visits": 10
+    },
+    {
+      "referrer": "localhost",
+      "visits": 10
+    },
+    {
+      "referrer": "www.aitoken.global",
+      "visits": 0
+    }
+  ]
+}

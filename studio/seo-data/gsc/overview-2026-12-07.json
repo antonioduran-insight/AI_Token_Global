@@ -1,0 +1,18 @@
+{
+  "siteUrl": "aitoken.global",
+  "snapshotDate": "2026-12-07",
+  "rangeDays": 30,
+  "dataSource": "gsc",
+  "current": {
+    "clicks": 187,
+    "impressions": 15769,
+    "ctr": 0.01185871012746528,
+    "avgPosition": 14.602067347327035
+  },
+  "previous": {
+    "clicks": 159,
+    "impressions": 11222,
+    "ctr": 0.014168597397968276,
+    "avgPosition": 13.824095526644092
+  }
+}
